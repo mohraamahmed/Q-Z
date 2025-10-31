@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QZ - نظام الامتحانات</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .card {
+            width: 100%;
+            max-width: 900px;
+            background: #fff;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,.25);
+            text-align: center;
+        }
+        h1 { color: #667eea; margin: 0 0 10px; font-size: 2.2em; }
+        p { color: #555; margin: 0 0 25px; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 16px;
+            margin-top: 20px;
+        }
+        a.btn {
+            display: block;
+            padding: 18px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 700;
+            color: #fff;
+            transition: transform .15s ease, box-shadow .2s ease;
+        }
+        .student { background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%); }
+        .admin { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+        a.btn:hover { transform: translateY(-2px); box-shadow: 0 10px 20px rgba(0,0,0,.15); }
+        footer { margin-top: 25px; color: #777; font-size: .95em; }
+        @media (max-width: 480px){ .card { padding: 24px; } }
+    </style>
+    <base href="./">
+</head>
+<body>
+    <div class="card">
+        <h1>QZ - نظام الامتحانات</h1>
+        <p>اختر نوع الدخول:</p>
+        <div class="grid">
+            <a class="btn student" href="student.html">🎓 دخول الطالب</a>
+            <a class="btn admin" href="admin.html">🛠️ دخول الأدمن</a>
+        </div>
+        <footer>
+            جميع الحقوق محفوظة © 2025 • أحمد محرم
+        </footer>
+    </div>
+</body>
+</html>
+
+
